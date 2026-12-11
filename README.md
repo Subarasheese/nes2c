@@ -17,11 +17,18 @@ picture and sound), runs a test of each function from saved states, builds the p
 
 `tools/core/nes/nes2c.py --help` lists the options.
 
+## Porting a game
+
+`tools/port/` turns a game's generated C into a native program: an SDL3 window with sound, keyboard and gamepads,
+a config file and battery saves, and a game layer that may replace any of the C's functions by name. Start from
+`tools/port/template/`; `tools/port/README.md` says how.
+
 ## Requirements
 
 - Python 3.11 or later
 - CMake 3.20 or later and a C compiler
-- SDL3, optional: the window build (without it, only the headless program)
+- SDL3: the window build of nes2c's projects (optional: without it, only the headless program) and the port toolkit
+- Ninja, for the port toolkit's build as its README gives it
 
 ## ROMs
 

@@ -5,6 +5,9 @@
 | `tools/core/` (the decompiler: `decompiler/`, `v60/`, `decompile.py`, `disassemble.py`, `recompile.py`) | [cheviman/arcade-decomp](https://github.com/cheviman/arcade-decomp), commit `3a214410495eca3d2062ce715e12be05742f812d`, with this project's changes | BSD-3-Clause (`LICENSE`) |
 | `tools/core/nes/reference/ares/` | [ares](https://github.com/ares-emulator/ares) at `99a40a4` | ISC (`tools/core/nes/reference/ares/LICENSE`) |
 
+[SDL3](https://github.com/libsdl-org/SDL) (zlib licence) is the window, sound and input of the generated projects and
+of the port toolkit (`tools/port/`); it is linked from the system's installation, not copied.
+
 ## The NES reference
 
 ares's 6502 core (`ares/component/processor/mos6502/`), its Famicom's CPU side, PPU, APU and gamepad (`ares/fc/cpu/`,
