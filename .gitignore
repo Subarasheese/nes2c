@@ -1,0 +1,9 @@
+# Game ROMs: never commit or publish
+*.nes
+*.unf
+*.fds
+*.zip
+rom/
+build/
+__pycache__/
+*.pyc
